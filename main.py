@@ -10,6 +10,7 @@ def pausa():
 def mostrar_menu_principal():
     opcion = 0
     while opcion != 4:
+        menu1.clear()
         print("****** Menu Principal ******")
         print("1. Informacion del sistema")
         print("2. Gestion de archivos y copias")
@@ -26,8 +27,10 @@ def mostrar_menu_principal():
             case 3:
                 menu3.mostrar_menu()
             case 4:
+                menu1.clear()
                 print("Saliendo. Gracias por utilizar mi Menu :)")
             case _:
+                menu1.clear()
                 print("Opcion no valida, introduzca una opcion entre [1-4].")
                 pausa()
 
