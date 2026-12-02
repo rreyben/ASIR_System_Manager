@@ -4,9 +4,6 @@ import menu2
 import menu3
 
 #FUnciones
-def pausa():
-    tecla = input("Pulse una tecla para continuar...")
-
 def mostrar_menu_principal():
     opcion = 0
     while opcion != 4:
@@ -32,7 +29,7 @@ def mostrar_menu_principal():
             case _:
                 menu1.clear()
                 print("Opcion no valida, introduzca una opcion entre [1-4].")
-                pausa()
+                menu1.pausa()
 
 #Programa Principal
 mostrar_menu_principal()
